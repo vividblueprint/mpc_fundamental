@@ -1,0 +1,51 @@
+{
+  "mujoco_version": "3.17.0",
+  "cad_mass_kg": 18.080356737201175,
+  "urdf_mass_com_tensor_errors": {
+    "mvrgo_description.urdf": [
+      6.808825503412663e-09,
+      6.976503529971455e-11,
+      9.046881544383153e-10
+    ],
+    "mvrgo_rl.urdf": [
+      6.819625752996217e-09,
+      6.978290418933692e-11,
+      9.05886639080632e-10
+    ]
+  },
+  "kinematic_mimic_closure_m": 4.5938111682792104e-14,
+  "four_bar_max_gap_m_under_motor_test": 1.2338267070673935e-05,
+  "gear_max_position_error_rad": 0.00026969801629059265,
+  "motors": {
+    "FL": {
+      "target_deg": -35.0,
+      "measured_deg": -35.00000000120747,
+      "rod_translation_m": 0.016839524772257388
+    },
+    "FR": {
+      "target_deg": 25.0,
+      "measured_deg": 24.999999998877453,
+      "rod_translation_m": 0.012120618380566911
+    },
+    "RL": {
+      "target_deg": 25.0,
+      "measured_deg": 24.99999999887765,
+      "rod_translation_m": 0.012120618380566781
+    },
+    "RR": {
+      "target_deg": -35.0,
+      "measured_deg": -35.000000001226326,
+      "rod_translation_m": 0.016839524772261777
+    }
+  },
+  "standing_seconds": 1.9999999999998905,
+  "standing_base_z_m": 0.309737295052666,
+  "standing_contact_closure_m": 0.00041192494697468317,
+  "standing_contact_geoms": [
+    "FL_foot_collision",
+    "FR_foot_collision",
+    "RL_foot_collision",
+    "RR_foot_collision"
+  ],
+  "xacro_manifest_and_launch_config_checks": true
+}

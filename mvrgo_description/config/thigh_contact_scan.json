@@ -1,0 +1,23 @@
+{
+  "resolution_degree": 1,
+  "threshold_penetration_m": 0.00015,
+  "neutral_pairs": [],
+  "first_contact_by_leg": {
+    "FL": {
+      "negative": null,
+      "positive": null
+    },
+    "FR": {
+      "negative": null,
+      "positive": null
+    },
+    "RL": {
+      "negative": null,
+      "positive": null
+    },
+    "RR": {
+      "negative": null,
+      "positive": null
+    }
+  }
+}
