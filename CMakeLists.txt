@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.8)
-project(mpc_tutorials)
+project(mpc_fundamental)
 
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
   add_compile_options(-Wall -Wextra -Wpedantic)
@@ -43,6 +43,7 @@ add_executable(pinocchio_demo src/pinocchio_demo.cpp)
 add_executable(centroidal_demo src/centroidal_demo.cpp)
 add_executable(gait_demo src/gait_demo.cpp)
 add_executable(swing_demo src/swing_demo.cpp)
+add_executable(contact_demo src/contact_demo.cpp)
 
 add_library(mpc_dynamics src/dynamics.cpp)
 
@@ -74,6 +75,7 @@ target_include_directories(pendulum_mpc PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/incl
 target_include_directories(centroidal_demo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_include_directories(gait_demo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_include_directories(swing_demo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_include_directories(contact_demo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 
 target_link_libraries(eigen_basics Eigen3::Eigen)
 target_link_libraries(robot_simulator Eigen3::Eigen)
@@ -116,6 +118,10 @@ target_link_libraries(centroidal_demo PRIVATE
     ocs2_centroidal_model::ocs2_centroidal_model
     ocs2_pinocchio_interface::ocs2_pinocchio_interface
 )
+target_link_libraries(contact_demo PRIVATE
+    ocs2_core::ocs2_core
+    ocs2_oc::ocs2_oc
+)
 
 # Install library
 install(
@@ -150,6 +156,7 @@ install(
   centroidal_demo
   gait_demo
   swing_demo
+  contact_demo
   DESTINATION lib/${PROJECT_NAME}
 )
 
