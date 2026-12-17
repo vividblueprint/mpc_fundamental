@@ -8,6 +8,8 @@
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>ament_index_cpp</depend>
+  <exec_depend>mvrgo_description</exec_depend>
 
   <depend>rclcpp</depend>
   <depend>std_msgs</depend>
